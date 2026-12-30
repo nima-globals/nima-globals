@@ -1,25 +1,28 @@
-<!-- Profile README for github.com/nima-globals -->
+# Nima Ebrahimi · نیما ابراهیمی
+
+I publish Windows applications and browser tools as **Nima Globals**. Explore my [portfolio in English](https://nimaebrahimi.ir/en/) or [رزومهٔ فارسی](https://nimaebrahimi.ir/).
+
+## Start with a project
+
+| Project | What you can do | Resources |
+| --- | --- | --- |
+| [RemoBar](https://github.com/nima-globals/RemoBar) | Press **Alt + Space** to find apps, files and browser history on Windows. | [English](https://nima-globals.github.io/RemoBar/) · [فارسی](https://nima-globals.github.io/RemoBar/fa.html) · [Releases](https://github.com/nima-globals/RemoBar/releases) |
+| [Talvori](https://github.com/Talvori/Talvori) | Compare folders side by side and preview files before opening them. | [User guide](https://talvori.github.io/guide.html#en) · [راهنما](https://talvori.github.io/guide.html#fa) |
+| [RemoFTP](https://github.com/RemoFTP/remoftp) | Review Git changes and choose files to transfer between local and remote folders. | [Website](https://remoftp.github.io/) · [راهنمای فارسی](https://github.com/RemoFTP/remoftp/blob/main/README.fa.md) |
+| [Remosearch](https://github.com/nima-globals/remosearch) | Search the web and keep notes on a Persian browser start page. | [Open dashboard](https://nima-globals.github.io/remosearch/) |
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6C5CE7,50:00D2D3,100:00F5A0&height=220&section=header&text=Nima%20Ebrahimi&fontSize=55&fontColor=ffffff&fontAlignY=38&animation=fadeIn&desc=Back-End%20Developer%20%E2%80%A2%20Software%20Engineer%20%E2%80%A2%20System%20Builder&descAlignY=55&descSize=18" width="100%"/>
-
-<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=500&size=22&duration=3000&pause=800&color=00D2D3&center=true&vCenter=true&width=600&lines=Building+secure+%26+scalable+systems;Remote+tools+%E2%80%A2+Networking+%E2%80%A2+Automation;Always+shipping+something+new" />
-
-<br/>
-
-<a href="https://nimaglobals.ir" target="_blank"><img src="https://img.shields.io/badge/🌐_Website-nimaglobals.ir-6C5CE7?style=for-the-badge&labelColor=0B0E13" /></a>
-<a href="https://nimaebrahimi.ir" target="_blank"><img src="https://img.shields.io/badge/💼_Portfolio-nimaebrahimi.ir-00D2D3?style=for-the-badge&labelColor=0B0E13" /></a>
-<a href="https://t.me/nimaglobals" target="_blank"><img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white&labelColor=0B0E13" /></a>
+<a href="https://nimaglobals.ir" target="_blank"><img alt="Website" src="https://img.shields.io/badge/🌐_Website-nimaglobals.ir-6C5CE7?style=for-the-badge&labelColor=0B0E13" /></a>
+<a href="https://nimaebrahimi.ir" target="_blank"><img alt="Portfolio" src="https://img.shields.io/badge/💼_Portfolio-nimaebrahimi.ir-00D2D3?style=for-the-badge&labelColor=0B0E13" /></a>
+<a href="https://t.me/nimaglobals" target="_blank"><img alt="Telegram" src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white&labelColor=0B0E13" /></a>
 
 <br/>
 
-<a href="https://www.linkedin.com/in/nima-ebrahimi-a07a02279" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0B0E13" /></a>
-<a href="https://www.instagram.com/nima.globals/" target="_blank"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white&labelColor=0B0E13" /></a>
+<a href="https://www.linkedin.com/in/nima-ebrahimi-a07a02279" target="_blank"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0B0E13" /></a>
+<a href="https://www.instagram.com/nima.globals/" target="_blank"><img alt="Instagram" src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white&labelColor=0B0E13" /></a>
 
 <br/><br/>
-
-<img src="https://komarev.com/ghpvc/?username=nima-globals&style=for-the-badge&color=6C5CE7&labelColor=0B0E13&label=PROFILE+VIEWS" />
 
 </div>
 
@@ -62,14 +65,13 @@ I enjoy working on remote management tools, networking utilities, automation, an
 
 <br/>
 
-## 🚀 Featured Projects
+## More desktop projects
 
 <table width="100%">
 <tr>
 <td width="50%" valign="top">
 
 ### 🎧 [RemoPlayer](https://github.com/nima-globals/RemoPlayer)
-<img src="https://img.shields.io/github/stars/nima-globals/RemoPlayer?style=flat-square&color=6C5CE7&labelColor=0B0E13" /> <img src="https://img.shields.io/github/last-commit/nima-globals/RemoPlayer?style=flat-square&color=6C5CE7&labelColor=0B0E13" />
 
 Modern radio & music player for Windows with full Windows Media integration and toast notifications.
 <br/><sub dir="rtl">پلیر رادیو و موزیک مدرن برای ویندوز با یکپارچگی کامل با ویجت مدیای ویندوز و اعلان‌های لحظه‌ای.</sub>
@@ -80,9 +82,8 @@ Modern radio & music player for Windows with full Windows Media integration and 
 <td width="50%" valign="top">
 
 ### 🌐 [AI DNS](https://github.com/nima-globals/ai-dns)
-<img src="https://img.shields.io/github/stars/nima-globals/ai-dns?style=flat-square&color=00D2D3&labelColor=0B0E13" /> <img src="https://img.shields.io/github/last-commit/nima-globals/ai-dns?style=flat-square&color=00D2D3&labelColor=0B0E13" />
 
-Smart DNS changer with AI-assisted selection and support for major DNS providers.
+Windows DNS utility with provider lists and latency comparisons.
 <br/><sub dir="rtl">تغییر‌دهنده DNS هوشمند با انتخاب خودکار بهترین DNS.</sub>
 
 `Windows App` `Networking`
@@ -92,19 +93,15 @@ Smart DNS changer with AI-assisted selection and support for major DNS providers
 <tr>
 <td width="50%" valign="top">
 
-### ⚡ [RemoSearch](https://github.com/nima-globals/remosearch)
-<img src="https://img.shields.io/github/stars/nima-globals/remosearch?style=flat-square&color=6C5CE7&labelColor=0B0E13" /> <img src="https://img.shields.io/github/last-commit/nima-globals/remosearch?style=flat-square&color=6C5CE7&labelColor=0B0E13" />
+### [PBOX](https://github.com/nima-globals/pbox)
 
-A modern, fully Persian browser start page with multi-engine search, live crypto prices, dual calendar, and dev tools.
-<br/><sub dir="rtl">صفحه‌ی شروع مرورگر، مدرن و کاملاً فارسی؛ جستجوی چند موتوره، بازار زنده‌ی کریپتو، تقویم شمسی/میلادی و ابزارهای توسعه‌دهنده.</sub>
-
-`Web App` `Vanilla JS` `localStorage`
+A Windows toolbox that incorporates Easy Saraf.
+<br/><sub dir="rtl">مجموعه ابزار ویندوز که امکانات ایزی صراف به آن منتقل شده است.</sub>
 
 </td>
 <td width="50%" valign="top">
 
 ### 🧮 [IP Calc](https://github.com/nima-globals/ipcalc)
-<img src="https://img.shields.io/github/stars/nima-globals/ipcalc?style=flat-square&color=00F5A0&labelColor=0B0E13" /> <img src="https://img.shields.io/github/last-commit/nima-globals/ipcalc?style=flat-square&color=00F5A0&labelColor=0B0E13" />
 
 Advanced IP & Subnet calculator — CIDR, ranges, broadcast, wildcard.
 <br/><sub dir="rtl">محاسبه‌گر حرفه‌ای IP و Subnet.</sub>
@@ -117,9 +114,8 @@ Advanced IP & Subnet calculator — CIDR, ranges, broadcast, wildcard.
 <td width="50%" valign="top">
 
 ### 💱 [Easy Saraf](https://github.com/nima-globals/easy-saraf)
-<img src="https://img.shields.io/github/stars/nima-globals/easy-saraf?style=flat-square&color=FDCB6E&labelColor=0B0E13" /> <img src="https://img.shields.io/github/last-commit/nima-globals/easy-saraf?style=flat-square&color=FDCB6E&labelColor=0B0E13" />
 
-Desktop app for live currency, gold, and coin prices.
+Earlier Windows app for currency, gold and coin prices. Its features moved to PBOX.
 <br/><sub dir="rtl">اپ دسکتاپ نمایش قیمت ارز، طلا و سکه.</sub>
 
 `Desktop App`
@@ -128,30 +124,15 @@ Desktop app for live currency, gold, and coin prices.
 <td width="50%" valign="top">
 
 ### 🪝 [Master Hook](https://github.com/nima-globals/master-hook)
-<img src="https://img.shields.io/github/stars/nima-globals/master-hook?style=flat-square&color=FF7675&labelColor=0B0E13" /> <img src="https://img.shields.io/github/last-commit/nima-globals/master-hook?style=flat-square&color=FF7675&labelColor=0B0E13" />
 
-Webhook sender with a clean UI and full feature set.
+Windows desktop editor for Discord webhook embeds.
 <br/><sub dir="rtl">ابزار ارسال Webhook با رابط کاربری ساده.</sub>
 
 `Python` `Webhooks`
 
 </td>
 </tr>
-<tr>
-<td width="50%" valign="top">
 
-### 📦 [PBOX](https://github.com/nima-globals/pbox)
-<img src="https://img.shields.io/github/stars/nima-globals/pbox?style=flat-square&color=74B9FF&labelColor=0B0E13" /> <img src="https://img.shields.io/github/last-commit/nima-globals/pbox?style=flat-square&color=74B9FF&labelColor=0B0E13" />
-
-All-in-one utility desktop toolbox.
-<br/><sub dir="rtl">جعبه‌ابزار همه‌کاره دسکتاپ.</sub>
-
-`Desktop App`
-
-</td>
-<td width="50%" valign="top">
-</td>
-</tr>
 </table>
 
 <p align="center"><i>⭐️ If you like a project, a star on the repo goes a long way!</i></p>
@@ -161,29 +142,12 @@ All-in-one utility desktop toolbox.
 ## 🧰 Tech Stack
 
 <p align="center">
-<img src="https://skillicons.dev/icons?i=py,php,mysql,linux,git,vscode&theme=dark" />
+<img alt="Python, PHP, MySQL, Linux, Git and Visual Studio Code" src="https://skillicons.dev/icons?i=py,php,mysql,linux,git,vscode&theme=dark" />
 </p>
 
 <p align="center">
-<img src="https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white&labelColor=0B0E13" />
-<img src="https://img.shields.io/badge/PyQt6-41CD52?style=for-the-badge&logo=qt&logoColor=white&labelColor=0B0E13" />
-</p>
-
-<br/>
-
-## 📊 GitHub Stats
-
-<p align="center">
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=nima-globals&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0B0E13&title_color=00D2D3&icon_color=6C5CE7&text_color=ffffff" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nima-globals&layout=compact&theme=tokyonight&hide_border=true&bg_color=0B0E13&title_color=00D2D3&text_color=ffffff" />
-</p>
-
-<p align="center">
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=nima-globals&theme=tokyonight&hide_border=true&background=0B0E13&ring=6C5CE7&fire=00F5A0&currStreakLabel=00D2D3" />
-</p>
-
-<p align="center">
-<img src="https://github-profile-trophy.vercel.app/?username=nima-globals&theme=tokyonight&no-frame=true&column=4&margin-w=8&margin-h=8" />
+<img alt="Windows" src="https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white&labelColor=0B0E13" />
+<img alt="PyQt6" src="https://img.shields.io/badge/PyQt6-41CD52?style=for-the-badge&logo=qt&logoColor=white&labelColor=0B0E13" />
 </p>
 
 <br/>
@@ -191,13 +155,11 @@ All-in-one utility desktop toolbox.
 ## 📬 Contact
 
 <p align="center">
-<a href="https://t.me/nimaglobals"><img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white&labelColor=0B0E13" /></a>
-<a href="https://www.linkedin.com/in/nima-ebrahimi-a07a02279"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0B0E13" /></a>
-<a href="https://www.instagram.com/nima.globals/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white&labelColor=0B0E13" /></a>
-<a href="https://nimaglobals.ir"><img src="https://img.shields.io/badge/🌐_nimaglobals.ir-6C5CE7?style=for-the-badge&labelColor=0B0E13" /></a>
-<a href="https://nimaebrahimi.ir"><img src="https://img.shields.io/badge/💼_nimaebrahimi.ir-00D2D3?style=for-the-badge&labelColor=0B0E13" /></a>
+<a href="https://t.me/nimaglobals"><img alt="Telegram" src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white&labelColor=0B0E13" /></a>
+<a href="https://www.linkedin.com/in/nima-ebrahimi-a07a02279"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0B0E13" /></a>
+<a href="https://www.instagram.com/nima.globals/"><img alt="Instagram" src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white&labelColor=0B0E13" /></a>
+<a href="https://nimaglobals.ir"><img alt="nimaglobals.ir" src="https://img.shields.io/badge/🌐_nimaglobals.ir-6C5CE7?style=for-the-badge&labelColor=0B0E13" /></a>
+<a href="https://nimaebrahimi.ir"><img alt="nimaebrahimi.ir" src="https://img.shields.io/badge/💼_nimaebrahimi.ir-00D2D3?style=for-the-badge&labelColor=0B0E13" /></a>
 </p>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00F5A0,50:00D2D3,100:6C5CE7&height=120&section=footer" width="100%"/>
 
 <p align="center"><sub>© Nima.Globals — Built with 💻 &amp; ☕</sub></p>
